@@ -2,4 +2,4 @@ This Search Engine Optimization(SEO) template has been created by Mehboob Ali ( 
 
 We welcome for suggestions and feedback to improve this document.
 
-A brief about Mehboob Shar: Mehboob Shar has more than 14 years of overall experience in IT industry, in start he was software Engineer and developed many web applications, ten he moved in digital marketing & specially in SEO industry.
+A brief about Mehboob Shar: Mehboob Shar has more than 14 years of overall experience in IT industry, in start he was software Engineer and developed many web applications, ten he moved in digital marketing & specially in SEO industry. He says that Website is your 24/7 digital presence, why not convert it into 24/7 non-stop marketing for your brand and products/services using SEO. Many other conventional or digital marketing channels are push marketing( forcibly showing your ads to people without their intentions) but fortunately, SEO is pull marketing, it means people come to you via searching their needs on Google (and other search engines) and they could be easily your customers and clients if you are top ranking in Google (and other search engines).
